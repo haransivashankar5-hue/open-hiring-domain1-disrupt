@@ -1,0 +1,11 @@
+Setup check   29-12-2026 10:44
+System        Darwin 27.2.0
+Python        3.14.3
+Git           git version 2.54.0 (Apple Git-157)
+Jupyter       not installed
+
+1. Sugar level of 10.6 g/100 ml : high
+2. Total bottles in the week    : 1095
+3. Best day                     : Sat
+4. Days above average           : ['Fri', 'Sat', 'Sun']
+5. Days until reorder           : 6
